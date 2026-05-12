@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(client)/[tenantSlug]/dashboard/page": "app/(client)/[tenantSlug]/dashboard/page.js",
+  "/superadmin/dashboard/page": "app/superadmin/dashboard/page.js",
+  "/superadmin/clients/page": "app/superadmin/clients/page.js"
+}
